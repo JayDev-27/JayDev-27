@@ -57,7 +57,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <br><a href="https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-macos?style=flat-square&labelColor=080606&color=ede7df&logo=apple&logoColor=white&label=Mac" alt="Download for Mac"></a> <a href="https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-windows?style=flat-square&labelColor=080606&color=ede7df&logo=windows&logoColor=white&label=Windows" alt="Download for Windows"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JayDev-27/Synthid-remover"><img src="https://raw.githubusercontent.com/JayDev-27/Synthid-remover/main/assets/hero.png" width="100%" alt="SynthID Remover"></a>
+<a href="https://github.com/JayDev-27/Synthid-remover"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/synthid-remover.jpg" width="100%" alt="SynthID Remover"></a>
 <b>SynthID Remover</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Synthid-remover?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
 <sub>Strips AI watermarks, C2PA credentials and SynthID signals, locally</sub>
 </td>
@@ -76,7 +76,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JayDev-27/Vantage"><img src="https://raw.githubusercontent.com/JayDev-27/Vantage/main/assets/screenshots/app-discover.jpg" width="100%" alt="Vantage"></a>
+<a href="https://github.com/JayDev-27/Vantage"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/vantage.jpg" width="100%" alt="Vantage"></a>
 <b>Vantage</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Vantage?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
 <sub>Fast, free live wallpapers for macOS, beneath your desktop icons</sub>
 </td>
