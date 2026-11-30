@@ -13,7 +13,7 @@
 
 <a href="https://github.com/JayDev-27?tab=followers"><img src="https://img.shields.io/github/followers/JayDev-27?style=flat-square&logo=github&labelColor=080606&color=e0263f&label=followers"></a>
 <a href="https://hits.sh/github.com/satiricalguru-profile/"><img src="https://hits.sh/github.com/satiricalguru-profile.svg?style=flat-square&color=e0263f&labelColor=080606&label=profile+views&extraCount=1392"></a>
-<a href="https://www.linkedin.com/in/jatin-pandey-66328141a/"><img src="https://img.shields.io/badge/LinkedIn-Jatin_Pandey-ede7df?style=flat-square&logo=linkedin&logoColor=ede7df&labelColor=080606"></a>
+<a href="https://www.linkedin.com/in/jatin-pandey-dev/"><img src="https://img.shields.io/badge/LinkedIn-Jatin_Pandey-ede7df?style=flat-square&logo=linkedin&logoColor=ede7df&labelColor=080606"></a>
 <a href="https://x.com/JayDevSG"><img src="https://img.shields.io/badge/X-@JayDevSG-ede7df?style=flat-square&logo=x&logoColor=ede7df&labelColor=080606"></a>
 <a href="https://leetcode.com/u/KiKISJ3blF/"><img src="https://img.shields.io/badge/LeetCode-65_solved-ede7df?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=080606"></a>
 <a href="mailto:jatinjio1212@gmail.com"><img src="https://img.shields.io/badge/Mail-jatinjio1212-ede7df?style=flat-square&logo=gmail&logoColor=ede7df&labelColor=080606"></a>
@@ -33,6 +33,14 @@
 ```
 
 I build **local-first AI tools**, **native desktop apps** and **real-time audio software**, then take them apart to see where they **break**. Most of what I make runs on *your* machine, not someone else's cloud. Off the clock I play **CTFs** and read binaries in **Ghidra**.
+
+<br>
+
+## ◉ &nbsp;Now
+
+- ❄️ **Project Admin, [Winter of Code Social 2026](https://woc.codesocial.tech)**: [Hikari](https://github.com/JayDev-27/Hikari) was accepted, and I'm mentoring contributors through its [good first issues](https://github.com/JayDev-27/Hikari/issues).
+- 🔀 **Contributing upstream**: recent merges in [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged) and [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged).
+- 🌫️ **Shipped [Airshift](https://github.com/JayDev-27/Airshift)** for PromptWars Virtual · Challenge 6: turns a city's PM2.5 forecast into a plan for your day (deterministic engine + Gemini, 14 Indian cities).
 
 <br>
 
@@ -60,8 +68,8 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <sub>3D web brawler · Three.js, Blender MCP and Tripo 3D assets</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JayDev-27/Hikari"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/studio-dark.png" width="100%" alt="Hikari"></a>
-<b>Hikari</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Hikari?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<a href="https://hikari-companion.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/website-demo.gif" width="100%" alt="The Hikari website: a giant HIKARI wordmark over a periwinkle sky with an opening sakura bud"></a>
+<b><a href="https://github.com/JayDev-27/Hikari">Hikari</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Hikari?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"> <img src="https://img.shields.io/badge/WOCS-2026-8ea3ff?style=flat-square&labelColor=080606"><br>
 <sub>Local-first anime AI companion for macOS with Live2D/VRM and phoneme lip-sync</sub>
 </td>
 </tr>
@@ -132,14 +140,18 @@ Canary is an early-warning prototype for workforce and population health. Upload
 
 ## ⇄ &nbsp;Merged upstream
 
-<sub>Pull requests merged into well-known open-source projects.</sub>
+<sub>Pull requests merged into well-known open-source projects (1k+ ★). hermes-agent, ty, corsair and libcloud were merged from my main account <a href="https://github.com/satiricalguru">@satiricalguru</a>; those PR pages come back once GitHub finishes its review.</sub>
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/NousResearch/hermes-agent/pull/150667"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 263k★</sub><br><sub>Dropstation folder inboxes</sub></td>
-<td align="center" width="25%"><a href="https://github.com/astral-sh/ty/pull/4978"><img src="https://github.com/astral-sh.png?size=96" width="56" alt="Astral"></a><br><b>ty</b><br><sub>astral-sh · 20k★</sub><br><sub>PyCharm 2026.3 setup docs</sub></td>
-<td align="center" width="25%"><a href="https://github.com/corsairdev/corsair/pull/1386"><img src="https://github.com/corsairdev.png?size=96" width="56" alt="Corsair"></a><br><b>corsair</b><br><sub>corsairdev · 15.7k★</sub><br><sub>Parseur integration, 29 ops</sub></td>
-<td align="center" width="25%"><a href="https://github.com/apache/libcloud/pull/2221"><img src="https://github.com/apache.png?size=96" width="56" alt="Apache"></a><br><b>libcloud</b><br><sub>apache · 2.1k★</sub><br><sub>Bracketed IPv6 endpoint parsing</sub></td>
+<td align="center" width="33%"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/morluto.png?size=96" width="56" alt="morluto"></a><br><b>rea</b><br><sub>morluto · 484k★ · 2 PRs</sub><br><sub>Windsurf &amp; Mastra Code setup fixes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 267k★</sub><br><sub>Dropstation folder inboxes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/astral-sh/ty"><img src="https://github.com/astral-sh.png?size=96" width="56" alt="Astral"></a><br><b>ty</b><br><sub>astral-sh · 20k★</sub><br><sub>PyCharm 2026.3 setup docs</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/corsairdev/corsair"><img src="https://github.com/corsairdev.png?size=96" width="56" alt="Corsair"></a><br><b>corsair</b><br><sub>corsairdev · 15.6k★</sub><br><sub>Parseur integration, 29 ops</sub></td>
+<td align="center" width="33%"><a href="https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/kornia.png?size=96" width="56" alt="Kornia"></a><br><b>kornia</b><br><sub>kornia · 12.5k★ · 2 PRs</sub><br><sub>Pixi/uv Python versions · patch window checks</sub></td>
+<td align="center" width="33%"><a href="https://github.com/apache/libcloud"><img src="https://github.com/apache.png?size=96" width="56" alt="Apache"></a><br><b>libcloud</b><br><sub>apache · 2.1k★</sub><br><sub>Bracketed IPv6 endpoint parsing</sub></td>
 </tr>
 </table>
 
@@ -212,13 +224,9 @@ Canary is an early-warning prototype for workforce and population health. Upload
 
 <div align="center">
 
-<a href="https://github.com/sponsors/satiricalguru"><img src="https://jatin-pandey-portfolio.vercel.app/api/sponsors.svg" alt="My GitHub sponsors"></a>
+<a href="https://jatin-pandey-portfolio.vercel.app/#sponsors"><img src="https://jatin-pandey-portfolio.vercel.app/api/sponsors.svg" alt="My GitHub sponsors"></a>
 
-<sub>Live: this updates the moment someone sponsors. Every sponsor becomes a pixel portrait in the <a href="https://jatin-pandey-portfolio.vercel.app/#sponsors">hall of fame</a>.</sub>
-
-<br><br>
-
-<a href="https://github.com/sponsors/satiricalguru"><img src="https://img.shields.io/badge/Become_a_sponsor-%E2%99%A5-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=080606"></a>
+<sub>Every sponsor becomes a pixel portrait in the <a href="https://jatin-pandey-portfolio.vercel.app/#sponsors">hall of fame</a>. GitHub Sponsors lives on <a href="https://github.com/satiricalguru">@satiricalguru</a> and is paused while that account is under review; the sponsor button comes back with it.</sub>
 
 </div>
 
