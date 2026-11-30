@@ -46,14 +46,15 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 
 ## ▣ &nbsp;Selected work
 
-<sub>Real screenshots. Every card opens the repo · more on the <a href="https://jatin-pandey-portfolio.vercel.app/#work">portfolio</a>.</sub>
+<sub>Live website loops and real screenshots. Every card opens the repo · more on the <a href="https://jatin-pandey-portfolio.vercel.app/#work">portfolio</a>.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://project-beatrice.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Portfolio/main/public/projects/Beatrice-voicechanger-windows.jpg" width="100%" alt="Project Beatrice"></a>
+<a href="https://project-beatrice.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/beatrice-website.gif" width="100%" alt="The Project Beatrice website: Become any voice. In real time."></a>
 <b>Project Beatrice</b> &nbsp;<a href="https://project-beatrice.vercel.app"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fproject-beatrice.vercel.app%2Fapi%2Fstars%3Fformat%3Dshields&style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85%20all%20repos&logo="></a><br>
 <sub>Real-time AI voice changer · 112 voices · ~10 ms · fully on-device</sub>
+<br><a href="https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-macos?style=flat-square&labelColor=080606&color=ede7df&logo=apple&logoColor=white&label=Mac" alt="Download for Mac"></a> <a href="https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-windows?style=flat-square&labelColor=080606&color=ede7df&logo=windows&logoColor=white&label=Windows" alt="Download for Windows"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JayDev-27/Synthid-remover"><img src="https://raw.githubusercontent.com/JayDev-27/Synthid-remover/main/assets/hero.png" width="100%" alt="SynthID Remover"></a>
@@ -63,9 +64,9 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://brawlverse.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Portfolio/main/public/projects/Brawlverse.jpg" width="100%" alt="Brawlverse"></a>
-<b>Brawlverse</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Brawlverse?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
-<sub>3D web brawler · Three.js, Blender MCP and Tripo 3D assets</sub>
+<a href="https://frontendlibrary.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/frontend-library-website.gif" width="100%" alt="The Frontend Library website: every great interface starts as a reference"></a>
+<b><a href="https://github.com/JayDev-27/Frontend-Library">Frontend Library</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Frontend-Library?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<sub>14,500+ curated frontend assets · components, motion, fonts &amp; templates with live previews</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://hikari-companion.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/website-demo.gif" width="100%" alt="The Hikari website: a giant HIKARI wordmark over a periwinkle sky with an opening sakura bud"></a>
@@ -80,15 +81,15 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <sub>Fast, free live wallpapers for macOS, beneath your desktop icons</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JayDev-27/ledgerlite"><img src="https://raw.githubusercontent.com/JayDev-27/ledgerlite/main/docs/screenshots/landing.jpg" width="100%" alt="LedgerLite"></a>
-<b>LedgerLite</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/ledgerlite?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<a href="https://ledgerlite-xi.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/ledgerlite-website.gif" width="100%" alt="The LedgerLite website: Own your money, quietly."></a>
+<b><a href="https://github.com/JayDev-27/ledgerlite">LedgerLite</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/ledgerlite?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
 <sub>Local-first personal finance manager · React 18, TypeScript &amp; Three.js</sub>
 </td>
 </tr>
 </table>
 
 <details>
-<summary>▸ <b>More builds</b> — MangaDock · FloodSetu · Frontend Library · RVC · Jarvis · OpenBot · Aurora…</summary>
+<summary>▸ <b>More builds</b> — Brawlverse · MangaDock · FloodSetu · RVC · Jarvis · OpenBot · Aurora…</summary>
 <br>
 
 | Project | What it is |
@@ -97,7 +98,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 | [**OpenBot**](https://github.com/JayDev-27/OpenBot) | Open-source AI teammates, each with its own sandboxed computer |
 | [**MangaDock**](https://mangadock.vercel.app) | Free, ad-free, open-source reader for manga, manhwa &amp; manhua |
 | [**FloodSetu**](https://floodsetu.vercel.app) | Multi-agent flood rescue dispatch with offline SOS and a tamper-evident ledger |
-| [**Frontend Library**](https://github.com/JayDev-27/Frontend-Library) | 14,500+ curated frontend assets with live previews |
+| [**Brawlverse**](https://brawlverse.vercel.app) | 3D web brawler · Three.js, Blender MCP and Tripo 3D assets |
 | [**RVC Voice Changer**](https://github.com/JayDev-27/RVC-Voicechanger) | Retrieval-based voice conversion with a Pedalboard DSP chain |
 | [**Aurora**](https://github.com/JayDev-27/Aurora-Voice) · [**Opencode-bridge**](https://github.com/JayDev-27/Opencode-bridge) | Ultra-low-latency macOS voice changer · free models inside Claude Desktop |
 
