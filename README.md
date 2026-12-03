@@ -57,8 +57,8 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <br><a href="https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-macos?style=flat-square&labelColor=080606&color=ede7df&logo=apple&logoColor=white&label=Mac" alt="Download for Mac"></a> <a href="https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-windows?style=flat-square&labelColor=080606&color=ede7df&logo=windows&logoColor=white&label=Windows" alt="Download for Windows"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JayDev-27/Synthid-remover"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/synthid-remover.jpg" width="100%" alt="SynthID Remover"></a>
-<b>SynthID Remover</b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Synthid-remover?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<a href="https://jaydev-27.github.io/Synthid-remover/"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/synthid-remover-website.gif" width="100%" alt="The SynthID Remover website: Clean media. Kept private."></a>
+<b><a href="https://github.com/JayDev-27/Synthid-remover">SynthID Remover</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Synthid-remover?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
 <sub>Strips AI watermarks, C2PA credentials and SynthID signals, locally</sub>
 </td>
 </tr>
