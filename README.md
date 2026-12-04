@@ -69,7 +69,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <sub>14,500+ curated frontend assets · components, motion, fonts &amp; templates with live previews</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://hikari-companion.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/website-demo.gif" width="100%" alt="The Hikari website: a giant HIKARI wordmark over a periwinkle sky with an opening sakura bud"></a>
+<a href="https://hikari-ai-companion.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/website-demo.gif" width="100%" alt="The Hikari website: a giant HIKARI wordmark over a periwinkle sky with an opening sakura bud"></a>
 <b><a href="https://github.com/JayDev-27/Hikari">Hikari</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Hikari?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"> <img src="https://img.shields.io/badge/WOCS-2026-8ea3ff?style=flat-square&labelColor=080606"><br>
 <sub>Local-first anime AI companion for macOS with Live2D/VRM and phoneme lip-sync</sub>
 </td>
