@@ -204,11 +204,12 @@ Canary is an early-warning prototype for workforce and population health. Upload
 
 <table border="0">
 <tr>
-<td align="center" width="20%"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="YOLO"><br><sub>YOLO</sub></td>
-<td align="center" width="20%"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="64" alt="Pull Shark"><br><sub>Pull Shark ×2</sub></td>
-<td align="center" width="20%"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="64" alt="Pair Extraordinaire"><br><sub>Pair Extraordinaire</sub></td>
-<td align="center" width="20%"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Quickdraw"><br><sub>Quickdraw</sub></td>
-<td align="center" width="20%"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="64" alt="Public Sponsor"><br><sub>Public Sponsor</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/galaxy-brain-default-847262c21056.png" width="64" alt="Galaxy Brain"><br><sub>Galaxy Brain</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="YOLO"><br><sub>YOLO</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="64" alt="Pull Shark"><br><sub>Pull Shark ×2</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/pair-extraordinaire-bronze-797214f41e7e.png" width="64" alt="Pair Extraordinaire"><br><sub>Pair Extraordinaire ×2</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Quickdraw"><br><sub>Quickdraw</sub></td>
+<td align="center" width="16%"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="64" alt="Public Sponsor"><br><sub>Public Sponsor</sub></td>
 </tr>
 </table>
 
