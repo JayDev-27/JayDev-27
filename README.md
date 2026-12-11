@@ -29,7 +29,7 @@
 > cat focus.txt
   local-first AI tools · native desktop apps · real-time audio · reverse engineering
 > echo $HOBBIES
-  anime (Reze is the best) · GTA VI countdown · keeping the Duolingo streak alive
+  anime (Reze is the best) · GTA VI Fav · keeping the Duolingo streak alive
 ```
 
 I build **local-first AI tools**, **native desktop apps** and **real-time audio software**, then take them apart to see where they **break**. Most of what I make runs on *your* machine, not someone else's cloud. Off the clock I play **CTFs** and read binaries in **Ghidra**.
