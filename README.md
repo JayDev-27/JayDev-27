@@ -39,7 +39,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 ## ◉ &nbsp;Now
 
 - ❄️ **Project Admin, [Winter of Code Social 2026](https://woc.codesocial.tech)**: [Hikari](https://github.com/JayDev-27/Hikari) was accepted, and I'm mentoring contributors through its [good first issues](https://github.com/JayDev-27/Hikari/issues).
-- 🔀 **Contributing upstream**: recent merges in [eugenioenko/ttt](https://github.com/eugenioenko/ttt/pull/2017) (a terminal code editor, 1.3k★), [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged) and [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged).
+- 🔀 **Contributing upstream** — added [reversed depth buffer support to the three.js meshlet renderer](https://github.com/mrdoob/three.js/pull/35897), fixed a [flaky terminal test in ttt](https://github.com/eugenioenko/ttt/pull/2017) and added [Ditto to Awesome Mac](https://github.com/jaywcjlove/awesome-mac/pull/5712).
 - 🌫️ **Shipped [Airshift](https://github.com/JayDev-27/Airshift)** for PromptWars Virtual · Challenge 6: turns a city's PM2.5 forecast into a plan for your day (deterministic engine + Gemini, 14 Indian cities).
 
 <br>
@@ -145,9 +145,9 @@ Canary is an early-warning prototype for workforce and population health. Upload
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/morluto.png?size=96" width="56" alt="morluto"></a><br><b>rea</b><br><sub>morluto · 493k★ · 2 PRs</sub><br><sub>Windsurf &amp; Mastra Code setup fixes</sub></td>
-<td align="center" width="33%"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 269k★</sub><br><sub>Dropstation folder inboxes</sub></td>
-<td align="center" width="33%"><a href="https://github.com/astral-sh/ty"><img src="https://github.com/astral-sh.png?size=96" width="56" alt="Astral"></a><br><b>ty</b><br><sub>astral-sh · 20.6k★</sub><br><sub>PyCharm 2026.3 setup docs</sub></td>
+<td align="center" width="33%"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/morluto.png?size=96" width="56" alt="morluto"></a><br><b>rea</b><br><sub>morluto · 497k★ · 2 PRs</sub><br><sub>Windsurf &amp; Mastra Code setup fixes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 271k★</sub><br><sub>Dropstation folder inboxes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/astral-sh/ty"><img src="https://github.com/astral-sh.png?size=96" width="56" alt="Astral"></a><br><b>ty</b><br><sub>astral-sh · 20.7k★</sub><br><sub>PyCharm 2026.3 setup docs</sub></td>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://github.com/corsairdev/corsair"><img src="https://github.com/corsairdev.png?size=96" width="56" alt="Corsair"></a><br><b>corsair</b><br><sub>corsairdev · 15.6k★</sub><br><sub>Parseur integration, 29 ops</sub></td>
@@ -155,9 +155,9 @@ Canary is an early-warning prototype for workforce and population health. Upload
 <td align="center" width="33%"><a href="https://github.com/apache/libcloud"><img src="https://github.com/apache.png?size=96" width="56" alt="Apache"></a><br><b>libcloud</b><br><sub>apache · 2.1k★</sub><br><sub>Bracketed IPv6 endpoint parsing</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"></td>
+<td align="center" width="33%"><a href="https://github.com/mrdoob/three.js/pull/35897"><img src="https://github.com/mrdoob.png?size=96" width="56" alt="mrdoob"></a><br><b>three.js</b><br><sub>mrdoob · 121k★</sub><br><sub>Reversed depth buffers for meshlet rendering</sub></td>
 <td align="center" width="33%"><a href="https://github.com/eugenioenko/ttt/pull/2017"><img src="https://github.com/eugenioenko.png?size=96" width="56" alt="eugenioenko"></a><br><b>ttt</b><br><sub>eugenioenko · 1.3k★</sub><br><sub>Race-free PTY test for mouse forwarding</sub></td>
-<td align="center" width="33%"></td>
+<td align="center" width="33%"><a href="https://github.com/jaywcjlove/awesome-mac/pull/5712"><img src="https://github.com/jaywcjlove.png?size=96" width="56" alt="jaywcjlove"></a><br><b>awesome-mac</b><br><sub>jaywcjlove · 121k★</sub><br><sub>Added Ditto to AI Tools</sub></td>
 </tr>
 </table>
 
