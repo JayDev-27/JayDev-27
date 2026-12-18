@@ -46,7 +46,7 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 
 ## ▣ &nbsp;Selected work
 
-<sub>Live website loops and real screenshots. Every card opens the repo · more on the <a href="https://jatin-pandey-portfolio.vercel.app/#work">portfolio</a>.</sub>
+<sub>Sorted by stars. Live website loops and real screenshots; every card opens the repo · more on the <a href="https://jatin-pandey-portfolio.vercel.app/#work">portfolio</a>.</sub>
 
 <table>
 <tr>
@@ -57,16 +57,17 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <br><a href="https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-macos?style=flat-square&labelColor=080606&color=ede7df&logo=apple&logoColor=white&label=Mac" alt="Download for Mac"></a> <a href="https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-windows?style=flat-square&labelColor=080606&color=ede7df&logo=windows&logoColor=white&label=Windows" alt="Download for Windows"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://jaydev-27.github.io/Synthid-remover/"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/synthid-remover-website.gif" width="100%" alt="The SynthID Remover website: Clean media. Kept private."></a>
-<b><a href="https://github.com/JayDev-27/Synthid-remover">SynthID Remover</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Synthid-remover?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
-<sub>Strips AI watermarks, C2PA credentials and SynthID signals, locally</sub>
+<a href="https://jaydev-27.github.io/claude-desktop-ditto/"><img src="https://raw.githubusercontent.com/JayDev-27/claude-desktop-ditto/main/assets/readme/demo.gif" width="100%" alt="Claude Ditto: a Code session with file edits, test output, a live task list and a recap box"></a>
+<b><a href="https://github.com/JayDev-27/claude-desktop-ditto">Claude Ditto</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/claude-desktop-ditto?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<sub>Open-source macOS AI workspace · Claude Code, Codex, OpenCode &amp; more with free, local or your own models</sub>
+<br><a href="https://github.com/JayDev-27/claude-desktop-ditto/releases/latest"><img src="https://img.shields.io/github/v/release/JayDev-27/claude-desktop-ditto?style=flat-square&labelColor=080606&color=ede7df&logo=apple&logoColor=white&label=Mac" alt="Download for Mac"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://frontendlibrary.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/frontend-library-website.gif" width="100%" alt="The Frontend Library website: every great interface starts as a reference"></a>
-<b><a href="https://github.com/JayDev-27/Frontend-Library">Frontend Library</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Frontend-Library?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
-<sub>14,500+ curated frontend assets · components, motion, fonts &amp; templates with live previews</sub>
+<a href="https://jaydev-27.github.io/Synthid-remover/"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/synthid-remover-website.gif" width="100%" alt="The SynthID Remover website: Clean media. Kept private."></a>
+<b><a href="https://github.com/JayDev-27/Synthid-remover">SynthID Remover</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Synthid-remover?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<sub>Strips AI watermarks, C2PA credentials and SynthID signals, locally</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://hikari-ai-companion.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Hikari/main/assets/readme/website-demo.gif" width="100%" alt="The Hikari website: a giant HIKARI wordmark over a periwinkle sky with an opening sakura bud"></a>
@@ -81,22 +82,22 @@ I build **local-first AI tools**, **native desktop apps** and **real-time audio 
 <sub>Fast, free live wallpapers for macOS, beneath your desktop icons</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ledgerlite-xi.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/ledgerlite-website.gif" width="100%" alt="The LedgerLite website: Own your money, quietly."></a>
-<b><a href="https://github.com/JayDev-27/ledgerlite">LedgerLite</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/ledgerlite?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
-<sub>Local-first personal finance manager · React 18, TypeScript &amp; Three.js</sub>
+<a href="https://frontendlibrary.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/JayDev-27/main/assets/projects/frontend-library-website.gif" width="100%" alt="The Frontend Library website: every great interface starts as a reference"></a>
+<b><a href="https://github.com/JayDev-27/Frontend-Library">Frontend Library</a></b> &nbsp;<img src="https://img.shields.io/github/stars/JayDev-27/Frontend-Library?style=flat-square&labelColor=080606&color=e0263f&label=%E2%98%85"><br>
+<sub>14,500+ curated frontend assets · components, motion, fonts &amp; templates with live previews</sub>
 </td>
 </tr>
 </table>
 
 <details>
-<summary>▸ <b>More builds</b> — Brawlverse · MangaDock · FloodSetu · RVC · Jarvis · OpenBot · Aurora…</summary>
+<summary>▸ <b>More builds</b> — LedgerLite · Brawlverse · FloodSetu · RVC · Jarvis · OpenBot · Aurora…</summary>
 <br>
 
 | Project | What it is |
 |:--|:--|
+| [**LedgerLite**](https://ledgerlite-xi.vercel.app) | Local-first personal finance manager · React 18, TypeScript &amp; Three.js |
 | [**Jarvis**](https://github.com/JayDev-27/Jarvis) | Holographic voice assistant with voice cloning &amp; real macOS actions |
 | [**OpenBot**](https://github.com/JayDev-27/OpenBot) | Open-source AI teammates, each with its own sandboxed computer |
-| [**MangaDock**](https://mangadock.vercel.app) | Free, ad-free, open-source reader for manga, manhwa &amp; manhua |
 | [**FloodSetu**](https://floodsetu.vercel.app) | Multi-agent flood rescue dispatch with offline SOS and a tamper-evident ledger |
 | [**Brawlverse**](https://brawlverse.vercel.app) | 3D web brawler · Three.js, Blender MCP and Tripo 3D assets |
 | [**RVC Voice Changer**](https://github.com/JayDev-27/RVC-Voicechanger) | Retrieval-based voice conversion with a Pedalboard DSP chain |
@@ -141,23 +142,27 @@ Canary is an early-warning prototype for workforce and population health. Upload
 
 ## ⇄ &nbsp;Merged upstream
 
-<sub>Pull requests merged into well-known open-source projects (1k+ ★). hermes-agent, ty, corsair and libcloud were merged from my main account <a href="https://github.com/satiricalguru">@satiricalguru</a>; those PR pages come back once GitHub finishes its review.</sub>
+<sub>Pull requests merged into well-known open-source projects (1k+ ★), sorted by stars. hermes-agent, ty, corsair and libcloud were merged from my main account <a href="https://github.com/satiricalguru">@satiricalguru</a>; those PR pages come back once GitHub finishes its review.</sub>
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/morluto.png?size=96" width="56" alt="morluto"></a><br><b>rea</b><br><sub>morluto · 497k★ · 2 PRs</sub><br><sub>Windsurf &amp; Mastra Code setup fixes</sub></td>
-<td align="center" width="33%"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 271k★</sub><br><sub>Dropstation folder inboxes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/morluto.png?size=96" width="56" alt="morluto"></a><br><b>rea</b><br><sub>morluto · 504k★ · 2 PRs</sub><br><sub>Windsurf &amp; Mastra Code setup fixes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://github.com/NousResearch.png?size=96" width="56" alt="Nous Research"></a><br><b>hermes-agent</b><br><sub>NousResearch · 274k★</sub><br><sub>Dropstation folder inboxes</sub></td>
+<td align="center" width="33%"><a href="https://github.com/mrdoob/three.js/pull/35897"><img src="https://github.com/mrdoob.png?size=96" width="56" alt="mrdoob"></a><br><b>three.js</b><br><sub>mrdoob · 122k★</sub><br><sub>Reversed depth buffers for meshlet rendering</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/jaywcjlove/awesome-mac/pull/5712"><img src="https://github.com/jaywcjlove.png?size=96" width="56" alt="jaywcjlove"></a><br><b>awesome-mac</b><br><sub>jaywcjlove · 121k★</sub><br><sub>Added Ditto to AI Tools</sub></td>
+<td align="center" width="33%"><a href="https://github.com/zulip/zulip/pull/40833"><img src="https://github.com/zulip.png?size=96" width="56" alt="Zulip"></a><br><b>zulip</b><br><sub>zulip · 26.5k★</sub><br><sub>CI warning for direct translation edits</sub></td>
 <td align="center" width="33%"><a href="https://github.com/astral-sh/ty"><img src="https://github.com/astral-sh.png?size=96" width="56" alt="Astral"></a><br><b>ty</b><br><sub>astral-sh · 20.7k★</sub><br><sub>PyCharm 2026.3 setup docs</sub></td>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://github.com/corsairdev/corsair"><img src="https://github.com/corsairdev.png?size=96" width="56" alt="Corsair"></a><br><b>corsair</b><br><sub>corsairdev · 15.6k★</sub><br><sub>Parseur integration, 29 ops</sub></td>
-<td align="center" width="33%"><a href="https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/kornia.png?size=96" width="56" alt="Kornia"></a><br><b>kornia</b><br><sub>kornia · 12.5k★ · 2 PRs</sub><br><sub>Pixi/uv Python versions · patch window checks</sub></td>
-<td align="center" width="33%"><a href="https://github.com/apache/libcloud"><img src="https://github.com/apache.png?size=96" width="56" alt="Apache"></a><br><b>libcloud</b><br><sub>apache · 2.1k★</sub><br><sub>Bracketed IPv6 endpoint parsing</sub></td>
+<td align="center" width="33%"><a href="https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AJayDev-27+is%3Amerged"><img src="https://github.com/kornia.png?size=96" width="56" alt="Kornia"></a><br><b>kornia</b><br><sub>kornia · 12.6k★ · 2 PRs</sub><br><sub>Pixi/uv Python versions · patch window checks</sub></td>
+<td align="center" width="33%"><a href="https://github.com/joe-shenouda/awesome-cyber-skills/pull/67"><img src="https://github.com/joe-shenouda.png?size=96" width="56" alt="joe-shenouda"></a><br><b>awesome-cyber-skills</b><br><sub>joe-shenouda · 4.9k★</sub><br><sub>Added three crypto CTF challenges</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/mrdoob/three.js/pull/35897"><img src="https://github.com/mrdoob.png?size=96" width="56" alt="mrdoob"></a><br><b>three.js</b><br><sub>mrdoob · 121k★</sub><br><sub>Reversed depth buffers for meshlet rendering</sub></td>
-<td align="center" width="33%"><a href="https://github.com/eugenioenko/ttt/pull/2017"><img src="https://github.com/eugenioenko.png?size=96" width="56" alt="eugenioenko"></a><br><b>ttt</b><br><sub>eugenioenko · 1.3k★</sub><br><sub>Race-free PTY test for mouse forwarding</sub></td>
-<td align="center" width="33%"><a href="https://github.com/jaywcjlove/awesome-mac/pull/5712"><img src="https://github.com/jaywcjlove.png?size=96" width="56" alt="jaywcjlove"></a><br><b>awesome-mac</b><br><sub>jaywcjlove · 121k★</sub><br><sub>Added Ditto to AI Tools</sub></td>
+<td align="center" width="33%"><a href="https://github.com/apache/libcloud"><img src="https://github.com/apache.png?size=96" width="56" alt="Apache"></a><br><b>libcloud</b><br><sub>apache · 2.1k★</sub><br><sub>Bracketed IPv6 endpoint parsing</sub></td>
+<td align="center" width="33%"><a href="https://github.com/eugenioenko/ttt/pull/2017"><img src="https://github.com/eugenioenko.png?size=96" width="56" alt="eugenioenko"></a><br><b>ttt</b><br><sub>eugenioenko · 1.4k★</sub><br><sub>Race-free PTY test for mouse forwarding</sub></td>
 </tr>
 </table>
 
